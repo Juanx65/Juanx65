@@ -53,7 +53,7 @@
   <tr><td><strong>Top stack</strong></td><td align="right"><code>Python, JavaScript, Verilog, Jupyter Notebook, TypeScript</code></td></tr>
   <tr><td><strong>Latest repo</strong></td><td align="right"><code>WifiSniffing</code></td></tr>
 </table>
-<p><sub>Updated 23 Dec 2026, 00:27 UTC</sub></p>
+<p><sub>Updated 23 Dec 2026, 06:18 UTC</sub></p>
 <!--END_SECTION:profile-overview-->
     </td>
   </tr>
@@ -110,10 +110,6 @@
   <tr>
     <td valign="top"><strong>Starred <a href="https://github.com/Qualcomm-AI-research/garment-gen">Qualcomm-AI-research/garment-gen</a></strong></td>
     <td valign="top" align="right"><sub>2026-11-25</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Starred <a href="https://github.com/razorback16/openjev">razorback16/openjev</a></strong></td>
-    <td valign="top" align="right"><sub>2026-11-22</sub></td>
   </tr>
 </table>
 <!--END_SECTION:recent-activity-->
