@@ -53,7 +53,7 @@
   <tr><td><strong>Top stack</strong></td><td align="right"><code>Python, JavaScript, Verilog, Jupyter Notebook, TypeScript</code></td></tr>
   <tr><td><strong>Latest repo</strong></td><td align="right"><code>WifiSniffing</code></td></tr>
 </table>
-<p><sub>Updated 29 Dec 2026, 12:15 UTC</sub></p>
+<p><sub>Updated 29 Dec 2026, 18:12 UTC</sub></p>
 <!--END_SECTION:profile-overview-->
     </td>
   </tr>
@@ -98,10 +98,6 @@
   <tr>
     <td valign="top"><strong>Starred <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></strong></td>
     <td valign="top" align="right"><sub>2026-12-11</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Starred <a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a></strong></td>
-    <td valign="top" align="right"><sub>2026-11-29</sub></td>
   </tr>
 </table>
 <!--END_SECTION:recent-activity-->
